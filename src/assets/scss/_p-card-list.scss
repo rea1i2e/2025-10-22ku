@@ -3,8 +3,6 @@
 @use "base/_breakpoints.scss" as *;
 
 .p-card-list {
-  --margin-top: rem(-80);
-  --n: 1;
 }
 
 .p-card-list__item {
@@ -14,16 +12,11 @@
 }
 
 .p-card-list__item:nth-child(n+2) {
-  margin-top: rem(-120);
+  margin-top: rem(-120); // Y軸を少し重ねる
 }
 
-// .p-card-list__item:nth-child(3) {
-//   --n: 1;
-//   margin-top: calc(rem(-80) * 2);
-// }
-
 .p-card-list__item:nth-child(even) {
-  margin-left: auto;
+  margin-left: auto; // 偶数番目だけ右寄せ
 }
 
 .p-card-list__item-image {
